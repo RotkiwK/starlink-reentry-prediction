@@ -19,8 +19,16 @@ tles = [
     {"EPOCH": "2024-03-01", "MEAN_MOTION": 15.5},
     {"EPOCH": "2024-03-15", "MEAN_MOTION": 15.7},
     {"EPOCH": "2024-03-29", "MEAN_MOTION": 15.9},
+    {"EPOCH": "2024-04-12", "MEAN_MOTION": 16.1},
+    {"EPOCH": "2024-04-19", "MEAN_MOTION": 16.3},
 ]
 
 df = pd.DataFrame(tles)
 df["ALTITUDE_KM"] = altitude_from_mean_motion(df["MEAN_MOTION"])
 print(df)
+
+is_low = df["ALTITUDE_KM"] < 350
+print(is_low)
+
+low_tles = df[is_low]
+print(low_tles)
