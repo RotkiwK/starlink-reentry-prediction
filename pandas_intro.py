@@ -37,14 +37,24 @@ print(low_tles)
 lowest_altitude_in_df = df["ALTITUDE_KM"].min()
 print(lowest_altitude_in_df)
 
+
 highest_altitude_in_df = df["ALTITUDE_KM"].max()
 print(highest_altitude_in_df)
+
 
 average_altitude_in_df = df["ALTITUDE_KM"].mean()
 print(average_altitude_in_df)
 
+
 number_of_row_df = len(df)
 print(number_of_row_df)
 
+
 number_of_row_low_tles = len(low_tles)
 print(number_of_row_low_tles)
+
+
+df.to_csv("data/tles_practice.csv", index=False)
+
+tles_from_file = pd.read_csv("data/tles_practice.csv")
+print(tles_from_file)
