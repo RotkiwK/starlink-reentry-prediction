@@ -27,8 +27,24 @@ df = pd.DataFrame(tles)
 df["ALTITUDE_KM"] = altitude_from_mean_motion(df["MEAN_MOTION"])
 print(df)
 
-is_low = df["ALTITUDE_KM"] < 350
-print(is_low)
+is_low = df["ALTITUDE_KM"] < 350    # True/False for each row: is it below 350 km?
+print(is_low)       
 
-low_tles = df[is_low]
+low_tles = df[is_low] # new table with only the rows where is_low is True
 print(low_tles)
+
+
+lowest_altitude_in_df = df["ALTITUDE_KM"].min()
+print(lowest_altitude_in_df)
+
+highest_altitude_in_df = df["ALTITUDE_KM"].max()
+print(highest_altitude_in_df)
+
+average_altitude_in_df = df["ALTITUDE_KM"].mean()
+print(average_altitude_in_df)
+
+number_of_row_df = len(df)
+print(number_of_row_df)
+
+number_of_row_low_tles = len(low_tles)
+print(number_of_row_low_tles)
