@@ -1,0 +1,14 @@
+# virtual environment
+.venv/
+
+# raw data (Space-Track terms: not redistributed)
+data/
+
+# Python cache files
+__pycache__/
+
+# Mac system files
+.DS_Store
+
+# secrets (Space-Track login)
+.env
