@@ -34,4 +34,3 @@ print(decayed[["SATNAME", "NORAD_CAT_ID", "LAUNCH", "DECAY"]].head())
 
 decayed.to_csv("data/starlink_decayed.csv", index=False)
 
-
